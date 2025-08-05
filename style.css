@@ -1,0 +1,50 @@
+body {
+  background-color: #0d1b2a;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+  margin: 0;
+}
+
+.quiz-container {
+  background-color: #1b263b;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
+
+#answers {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.answer-btn {
+  display: block;
+  background-color: #415a77;
+  border: none;
+  color: white;
+  padding: 10px;
+  margin: 10px 0;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.answer-btn:hover {
+  background-color: #1b9aaa;
+}
+
+#next-btn, #download-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #1b9aaa;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
